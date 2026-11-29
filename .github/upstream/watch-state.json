@@ -1,7 +1,7 @@
 {
   "version": 1,
   "heads": {
-    "official-alpha": "87e08489b701e919730594b0fa5300d2a9d1dc84",
+    "official-alpha": "5807ee08fd27a35b73eb38957953fd83ed75abcd",
     "official-main": "008b91bfe8c0e2daca0ab69061efd9ea1ad71bd2",
     "official-release": "v1.19.34",
     "smart-liuran": "574c6db4a5dbbb16a262ce382c78fce7d5c5a780",
@@ -180,8 +180,14 @@
       "old": "1348c4d2dee81f6941443b3d8b8a78a602b3d89c",
       "new": "d7c67333617e162f698a1339bb0b7fc9aa7547d6",
       "time": "2026-11-28T17:09:09+00:00"
+    },
+    {
+      "name": "official-alpha",
+      "old": "87e08489b701e919730594b0fa5300d2a9d1dc84",
+      "new": "5807ee08fd27a35b73eb38957953fd83ed75abcd",
+      "time": "2026-11-29T03:21:11+00:00"
     }
   ],
-  "pending_ci": false,
-  "last_changed": "2026-11-28T17:09:09+00:00"
+  "pending_ci": true,
+  "last_changed": "2026-11-29T03:21:11+00:00"
 }
