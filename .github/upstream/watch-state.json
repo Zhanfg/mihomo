@@ -188,6 +188,6 @@
       "time": "2026-11-29T03:21:11+00:00"
     }
   ],
-  "pending_ci": true,
+  "pending_ci": false,
   "last_changed": "2026-11-29T03:21:11+00:00"
 }
