@@ -9,22 +9,10 @@
     "tun-metacubex": "28b73db26483ea2360c2890c510d1737fc4bf5cc",
     "tun-sagernet": "f1dd9d4d8bb9b62ab9134ba0d71b220c87af20c3",
     "ebpf-cilium": "862b60f0fc9352a90d8ea58a2521aebce619cf88",
-    "chizi-sing-ebpf": "1b82a41143ba050f9f7bf975c564c9714140cce1",
-    "chizi-sing-box": "b828824f0bd2468bf1777923ae7e824b3a77dc70"
+    "chizi-sing-ebpf": "02254f908d087e452881ed81597e7bb9418025e3",
+    "chizi-sing-box": "4876d812ef079bc03bc7ac669df75ac0268eaafb"
   },
   "history": [
-    {
-      "name": "smart-vernesong",
-      "old": "c4df732a2c00731ea1a7c414500d161f5810f20e",
-      "new": "6a80483318c964efe400c92565038335c0c80e41",
-      "time": "2026-11-17T19:51:35+00:00"
-    },
-    {
-      "name": "official-alpha",
-      "old": "3c0d10a503f7b2fde3fe167d4d91dd05725d5268",
-      "new": "2be2f0890978695637a61745ecb08b110d5e7719",
-      "time": "2026-11-18T01:58:36+00:00"
-    },
     {
       "name": "tun-sagernet",
       "old": "6bde9edf784f77144c56a906911de323c8d1a62c",
@@ -192,8 +180,20 @@
       "old": "81cee4fb3a72b22b416a9f13aa531e4d12ed840e",
       "new": "f1dd9d4d8bb9b62ab9134ba0d71b220c87af20c3",
       "time": "2026-11-30T11:52:11+00:00"
+    },
+    {
+      "name": "chizi-sing-ebpf",
+      "old": "1b82a41143ba050f9f7bf975c564c9714140cce1",
+      "new": "02254f908d087e452881ed81597e7bb9418025e3",
+      "time": "2026-12-01T00:49:49+00:00"
+    },
+    {
+      "name": "chizi-sing-box",
+      "old": "b828824f0bd2468bf1777923ae7e824b3a77dc70",
+      "new": "4876d812ef079bc03bc7ac669df75ac0268eaafb",
+      "time": "2026-12-01T00:49:49+00:00"
     }
   ],
-  "pending_ci": false,
-  "last_changed": "2026-11-30T11:52:11+00:00"
+  "pending_ci": true,
+  "last_changed": "2026-12-01T00:49:49+00:00"
 }
