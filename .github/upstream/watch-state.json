@@ -10,15 +10,9 @@
     "tun-sagernet": "f1dd9d4d8bb9b62ab9134ba0d71b220c87af20c3",
     "ebpf-cilium": "862b60f0fc9352a90d8ea58a2521aebce619cf88",
     "chizi-sing-ebpf": "02254f908d087e452881ed81597e7bb9418025e3",
-    "chizi-sing-box": "4876d812ef079bc03bc7ac669df75ac0268eaafb"
+    "chizi-sing-box": "d7ba41eb62726165e74afeafff233d9845039d97"
   },
   "history": [
-    {
-      "name": "tun-sagernet",
-      "old": "6bde9edf784f77144c56a906911de323c8d1a62c",
-      "new": "4486c14ba472e42f62d04e9b7b661690e62c78f8",
-      "time": "2026-11-19T08:00:31+00:00"
-    },
     {
       "name": "tun-metacubex",
       "old": "ef2c0409a4db84554e1551be7da9eb960406ad64",
@@ -192,8 +186,14 @@
       "old": "b828824f0bd2468bf1777923ae7e824b3a77dc70",
       "new": "4876d812ef079bc03bc7ac669df75ac0268eaafb",
       "time": "2026-12-01T00:49:49+00:00"
+    },
+    {
+      "name": "chizi-sing-box",
+      "old": "4876d812ef079bc03bc7ac669df75ac0268eaafb",
+      "new": "d7ba41eb62726165e74afeafff233d9845039d97",
+      "time": "2026-12-01T16:46:53+00:00"
     }
   ],
-  "pending_ci": false,
-  "last_changed": "2026-12-01T00:49:49+00:00"
+  "pending_ci": true,
+  "last_changed": "2026-12-01T16:46:53+00:00"
 }
