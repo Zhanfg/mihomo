@@ -7,18 +7,12 @@
     "smart-liuran": "574c6db4a5dbbb16a262ce382c78fce7d5c5a780",
     "smart-vernesong": "d7c67333617e162f698a1339bb0b7fc9aa7547d6",
     "tun-metacubex": "28b73db26483ea2360c2890c510d1737fc4bf5cc",
-    "tun-sagernet": "f1dd9d4d8bb9b62ab9134ba0d71b220c87af20c3",
+    "tun-sagernet": "8b7d7d5de8e88cc8030da53ec58c6405a22bf828",
     "ebpf-cilium": "862b60f0fc9352a90d8ea58a2521aebce619cf88",
     "chizi-sing-ebpf": "02254f908d087e452881ed81597e7bb9418025e3",
     "chizi-sing-box": "d7ba41eb62726165e74afeafff233d9845039d97"
   },
   "history": [
-    {
-      "name": "tun-metacubex",
-      "old": "ef2c0409a4db84554e1551be7da9eb960406ad64",
-      "new": "1e2ce55258fe398c325a5a31fc029c020c88392e",
-      "time": "2026-11-19T17:17:49+00:00"
-    },
     {
       "name": "ebpf-cilium",
       "old": "6951718af7885e1aeaf98624960ca88c86112303",
@@ -192,8 +186,14 @@
       "old": "4876d812ef079bc03bc7ac669df75ac0268eaafb",
       "new": "d7ba41eb62726165e74afeafff233d9845039d97",
       "time": "2026-12-01T16:46:53+00:00"
+    },
+    {
+      "name": "tun-sagernet",
+      "old": "f1dd9d4d8bb9b62ab9134ba0d71b220c87af20c3",
+      "new": "8b7d7d5de8e88cc8030da53ec58c6405a22bf828",
+      "time": "2026-12-04T17:53:23+00:00"
     }
   ],
-  "pending_ci": false,
-  "last_changed": "2026-12-01T16:46:53+00:00"
+  "pending_ci": true,
+  "last_changed": "2026-12-04T17:53:23+00:00"
 }
