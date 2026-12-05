@@ -9,22 +9,10 @@
     "tun-metacubex": "28b73db26483ea2360c2890c510d1737fc4bf5cc",
     "tun-sagernet": "8b7d7d5de8e88cc8030da53ec58c6405a22bf828",
     "ebpf-cilium": "862b60f0fc9352a90d8ea58a2521aebce619cf88",
-    "chizi-sing-ebpf": "02254f908d087e452881ed81597e7bb9418025e3",
-    "chizi-sing-box": "d7ba41eb62726165e74afeafff233d9845039d97"
+    "chizi-sing-ebpf": "6faf6a37d077544f50c6d4466200f094c9171f4b",
+    "chizi-sing-box": "177d497878d796183d484b8c6ba3152b2c38fd27"
   },
   "history": [
-    {
-      "name": "smart-vernesong",
-      "old": "6a80483318c964efe400c92565038335c0c80e41",
-      "new": "1348c4d2dee81f6941443b3d8b8a78a602b3d89c",
-      "time": "2026-11-22T17:52:09+00:00"
-    },
-    {
-      "name": "tun-sagernet",
-      "old": "4486c14ba472e42f62d04e9b7b661690e62c78f8",
-      "new": "1d143df634e5ce5c2406b98ac187a489ff3bf414",
-      "time": "2026-11-22T23:05:39+00:00"
-    },
     {
       "name": "tun-sagernet",
       "old": "1d143df634e5ce5c2406b98ac187a489ff3bf414",
@@ -192,8 +180,20 @@
       "old": "d7c67333617e162f698a1339bb0b7fc9aa7547d6",
       "new": "fbac0b069f49445fd90f9fddb3e78f796f32bd9c",
       "time": "2026-12-05T08:27:24+00:00"
+    },
+    {
+      "name": "chizi-sing-ebpf",
+      "old": "02254f908d087e452881ed81597e7bb9418025e3",
+      "new": "6faf6a37d077544f50c6d4466200f094c9171f4b",
+      "time": "2026-12-05T17:26:58+00:00"
+    },
+    {
+      "name": "chizi-sing-box",
+      "old": "d7ba41eb62726165e74afeafff233d9845039d97",
+      "new": "177d497878d796183d484b8c6ba3152b2c38fd27",
+      "time": "2026-12-05T17:26:58+00:00"
     }
   ],
-  "pending_ci": false,
-  "last_changed": "2026-12-05T08:27:24+00:00"
+  "pending_ci": true,
+  "last_changed": "2026-12-05T17:26:58+00:00"
 }
