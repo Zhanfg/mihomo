@@ -194,6 +194,6 @@
       "time": "2026-12-05T17:26:58+00:00"
     }
   ],
-  "pending_ci": true,
+  "pending_ci": false,
   "last_changed": "2026-12-05T17:26:58+00:00"
 }
