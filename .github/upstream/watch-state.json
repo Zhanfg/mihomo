@@ -5,7 +5,7 @@
     "official-main": "008b91bfe8c0e2daca0ab69061efd9ea1ad71bd2",
     "official-release": "v1.19.34",
     "smart-liuran": "574c6db4a5dbbb16a262ce382c78fce7d5c5a780",
-    "smart-vernesong": "d7c67333617e162f698a1339bb0b7fc9aa7547d6",
+    "smart-vernesong": "fbac0b069f49445fd90f9fddb3e78f796f32bd9c",
     "tun-metacubex": "28b73db26483ea2360c2890c510d1737fc4bf5cc",
     "tun-sagernet": "8b7d7d5de8e88cc8030da53ec58c6405a22bf828",
     "ebpf-cilium": "862b60f0fc9352a90d8ea58a2521aebce619cf88",
@@ -13,12 +13,6 @@
     "chizi-sing-box": "d7ba41eb62726165e74afeafff233d9845039d97"
   },
   "history": [
-    {
-      "name": "official-alpha",
-      "old": "2be2f0890978695637a61745ecb08b110d5e7719",
-      "new": "100ff73ae769c15562d6e174e88bf0da401ec4e2",
-      "time": "2026-11-20T04:20:00+00:00"
-    },
     {
       "name": "smart-vernesong",
       "old": "6a80483318c964efe400c92565038335c0c80e41",
@@ -192,8 +186,14 @@
       "old": "faf5a5e0a2d72a31bac4de4f50e4f2250312fd23",
       "new": "8800161758a6203680a83c4ed96c96b17e48576a",
       "time": "2026-12-05T00:37:34+00:00"
+    },
+    {
+      "name": "smart-vernesong",
+      "old": "d7c67333617e162f698a1339bb0b7fc9aa7547d6",
+      "new": "fbac0b069f49445fd90f9fddb3e78f796f32bd9c",
+      "time": "2026-12-05T08:27:24+00:00"
     }
   ],
-  "pending_ci": false,
-  "last_changed": "2026-12-05T00:37:34+00:00"
+  "pending_ci": true,
+  "last_changed": "2026-12-05T08:27:24+00:00"
 }
