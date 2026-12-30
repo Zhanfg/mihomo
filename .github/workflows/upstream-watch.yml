@@ -1,9 +1,6 @@
 name: Upstream Watch (State Branch + P1 Baseline CI)
 
 on:
-  schedule:
-    # Every five minutes, offset from the top of each hour.
-    - cron: '3-58/5 * * * *'
   workflow_dispatch:
   pull_request:
     paths:
