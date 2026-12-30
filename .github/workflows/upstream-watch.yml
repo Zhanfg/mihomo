@@ -1,6 +1,7 @@
 name: Upstream Watch (State Branch + P1 Baseline CI)
 
 on:
+  # Schedule removed 2026-12-30; manual dispatch only.
   workflow_dispatch:
   pull_request:
     paths:
